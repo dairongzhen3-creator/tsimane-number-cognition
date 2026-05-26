@@ -1,0 +1,58 @@
+cff-version: 1.2.0
+message: "If you use this software or the manuscript, please cite the paper and this archive."
+type: software
+title: "tsimane-number-cognition: Replication archive for Education-selective dissociations in Tsimane number cognition"
+authors:
+  - family-names: "Dai"
+    given-names: "Rongzhen"
+    orcid: "https://orcid.org/0009-0005-7165-0080"
+    email: "dairongzhen3@gmail.com"
+    affiliation: "Independent Researcher, Yangzhou, China"
+version: "1.0.0"
+date-released: "2026-05-26"
+license: MIT
+repository-code: "https://github.com/dairongzhen3-creator/tsimane-number-cognition"
+abstract: >
+  Replication archive for the manuscript "Education-selective dissociations in
+  Tsimane number cognition: Subset-knower invariance and cardinal-principle
+  sensitivity across two samples", submitted to Cognitive Science (Wiley) in
+  2026. Contains the submitted manuscript (markdown / docx / preprint pdf),
+  CC-BY 4.0 public secondary data (Study 1 N=21 pilot battery; Study 2
+  N=1,163 meta-analytic pool from six prior Tsimane number studies), Python
+  analysis scripts that reproduce all numbers in the paper (composite GEE for
+  Study 1; meta-analytic logistic regression for Study 2; Firth penalized
+  likelihood / bootstrap sensitivity), derived result CSVs, and four
+  publication-ready figures.
+keywords:
+  - numerical cognition
+  - neuronal recycling
+  - cardinal principle
+  - knower level
+  - Tsimane
+  - cross-cultural cognition
+  - education
+  - meta-analysis
+  - generalized estimating equations
+references:
+  - type: article
+    title: "Diverse mathematical knowledge among indigenous Amazonians"
+    authors:
+      - family-names: "O'Shaughnessy"
+        given-names: "David"
+      - family-names: "Cristiano"
+        given-names: "Victor"
+      - family-names: "Bisson"
+        given-names: "Marie-Josee"
+      - family-names: "Decker"
+        given-names: "Solomon"
+      - family-names: "Schwartz"
+        given-names: "Allen"
+      - family-names: "Gibson"
+        given-names: "Edward"
+      - family-names: "Piantadosi"
+        given-names: "Steven T."
+    journal: "Proceedings of the National Academy of Sciences"
+    volume: 120
+    issue: 35
+    year: 2023
+    doi: "10.1073/pnas.2215999120"
